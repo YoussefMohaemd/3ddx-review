@@ -1,9 +1,9 @@
 ---
 name: 3ddx-review
-description: Use when a 3DDX developer asks to review a task, user story, branch or Angular component on Connect or iSmile Home, asks whether work (including AI-written code) was delivered correctly, what percentage is done, what is missing, whether old behavior broke or something was wrongly removed, or asks to re-check fixes. Requests may be in any language, including Egyptian Arabic.
+description: Use when a 3DDX developer asks to review a task, user story, branch or Angular component on any 3DDX project or repository (e.g. Connect, iSmile Home, or any other), asks whether work (including AI-written code) was delivered correctly, what percentage is done, what is missing, whether old behavior broke or something was wrongly removed, or asks to re-check fixes. Requests may be in any language, including Egyptian Arabic.
 metadata:
   author: 3DDX
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # 3DDX Review
